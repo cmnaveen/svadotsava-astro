@@ -1,0 +1,61 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import CartDrawer from '../components/CartDrawer.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  bodyClass?: string;
+  activePage?: string;
+}
+
+const { 
+  title = "Svādotsava™ — A Celebration of Taste", 
+  description = "A Celebration of Taste — South Indian food, specialty coffee & artisan teas. Opening Summer 2027.", 
+  bodyClass = "",
+  activePage = "" 
+} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content="https://svadotsava.com/assets/images/millets/hero_grains.png" />
+  
+  <link rel="icon" type="image/png" href="/assets/images/brand/black_logo_circle_nobg.png" />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="/assets/css/colors_and_type.css">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=4">
+  <link rel="stylesheet" href="/assets/css/festivals.css">
+  
+  <!-- Analytics -->
+  <script data-goatcounter="https://svadotsava.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class={bodyClass}>
+  <Nav activePage={activePage} />
+  
+  <slot />
+  
+  <Footer />
+  <CartDrawer />
+  
+  <!-- Global Scripts -->
+  <script is:inline src="/assets/js/cart.js"></script>
+  <script is:inline src="/assets/js/festivals.js"></script>
+</body>
+</html>

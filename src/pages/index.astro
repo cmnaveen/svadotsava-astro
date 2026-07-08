@@ -1,0 +1,209 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Svādotsava™ — A Celebration of Taste" activePage="home">
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-watermark" aria-hidden="true">
+        <img src="assets/images/brand/black_logo_circle_nobg.png" alt="" />
+      </div>
+
+      <div class="container hero-inner">
+        <h1 class="reveal" data-delay="0">Svādotsava<sup class="tm">&trade;</sup></h1>
+        <p class="tagline reveal" data-delay="100">A Celebration of Taste</p>
+
+        <div class="trinity reveal" data-delay="200">
+          <div class="tri-item">
+            <div class="tri-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2v20M8 6c0 2-2 4-4 4M8 10c0 2-2 4-4 4M8 14c0 2-2 4-4 4M16 6c0 2 2 4 4 4M16 10c0 2 2 4 4 4M16 14c0 2 2 4 4 4" />
+              </svg>
+            </div>
+            <div class="tri-label">Golden Grains</div>
+          </div>
+          <div class="tri-item">
+            <div class="tri-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zM6 1v3M10 1v3M14 1v3" />
+              </svg>
+            </div>
+            <div class="tri-label">Heart of Coffee</div>
+          </div>
+          <div class="tri-item">
+            <div class="tri-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10ZM2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <div class="tri-label">Spirit of Tea</div>
+          </div>
+        </div>
+
+        <div class="pill reveal" data-delay="300">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          Opening Summer 2027
+        </div>
+
+        <p class="reveal" data-delay="400">
+          Where every meal is an <em>Utsava</em> — a sacred festival that lifts the spirit and nourishes the soul.
+          Something the city has never tasted before is rising. Be there on Day&nbsp;One.
+        </p>
+
+        <div class="tiny-gold reveal" data-delay="500">— A CELEBRATION OF TASTE —</div>
+
+        <div id="signup-container">
+          <form class="signup reveal" data-delay="600" id="signup-form">
+            <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required />
+            <button class="btn" type="submit">Join the Inner Circle <span class="arrow">→</span></button>
+          </form>
+          <div id="signup-success" class="success-message reveal" style="display: none;">
+            <div style="margin-bottom: 18px; display:flex; justify-content:center;">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <circle cx="28" cy="28" r="27" stroke="#c09050" stroke-width="1.5" opacity="0.55" />
+                <path d="M18 28l7 7 13-13" stroke="#c09050" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>You're on the list!</h3>
+            <p>We'll reach out to you first when our doors open. Welcome to the inner circle.</p>
+          </div>
+          <div id="signup-error" class="error-message" style="display: none;">
+            Something went wrong. Please try again or email us directly at svadotsava.cafe@gmail.com.
+          </div>
+        </div>
+        <div class="hint reveal" data-delay="700">Be the first to know when we open our doors</div>
+      </div>
+    </section>
+
+    <!-- INFO CARDS -->
+    <section class="muted-section">
+      <div class="container center">
+        <h2 class="reveal">Be First. Be Inside the Circle.</h2>
+        <p class="lead reveal" data-delay="100">Everything you need to know before we open our doors.</p>
+
+        <div class="cards">
+          <div class="card reveal" data-delay="150">
+            <div class="icircle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <h3>Opening Date</h3>
+            <p>Summer 2027 / Exact date to be announced</p>
+          </div>
+
+          <div class="card reveal" data-delay="250">
+            <div class="icircle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>Location</h3>
+            <p>South India — our address will be revealed closer to opening</p>
+          </div>
+
+          <div class="card reveal" data-delay="350">
+            <div class="icircle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <h3>Get in Touch</h3>
+            <p><a href="mailto:svadotsava.cafe@gmail.com">svadotsava.cafe@gmail.com</a><br />We’d love to hear from you</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IS -->
+    <section>
+      <div class="container center">
+        <h2 class="reveal">The Essence of Svādotsava<sup class="tm">&trade;</sup></h2>
+        <p class="lead reveal" data-delay="100">
+          In the sacred Shastras, <em>Svāda</em> is more than taste—it is the soulful relishing of life’s essence.
+          Combined with <em>Utsava</em>, which means “a celebration that removes worldly sorrow,” our name is our mission.
+        </p>
+        <p class="lead reveal" data-delay="200" style="margin-top:10px;">
+          We’re creating a sanctuary where food lovers, caffeine seekers, and tea connoisseurs unite in celebration.
+          A space where every meal lifts the spirit and every visit feels like coming home.
+        </p>
+
+        <a class="outline-btn reveal" data-delay="300" href="story.html">Learn More About Our Story</a>
+      </div>
+    </section>
+  </main>
+
+  <script is:inline>
+    // Smooth scroll-reveal animations (IntersectionObserver) + small stagger
+    const revealEls = [...document.querySelectorAll('.reveal')];
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const delay = parseInt(el.getAttribute('data-delay') || '0', 10);
+        setTimeout(() => el.classList.add('in'), delay);
+        io.unobserve(el);
+      });
+    }, { threshold: 0.1 });
+
+    revealEls.forEach(el => io.observe(el));
+
+    // Hero initial stagger (ensures fast fade even if already in view)
+    window.addEventListener('load', () => {
+      revealEls.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.95) {
+          const delay = parseInt(el.getAttribute('data-delay') || '0', 10);
+          setTimeout(() => el.classList.add('in'), delay);
+        }
+      });
+    });
+
+    // Notify Me Form Handling
+    const signupForm = document.getElementById('signup-form');
+    const signupSuccess = document.getElementById('signup-success');
+    const signupError = document.getElementById('signup-error');
+
+    if (signupForm) {
+      signupForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        signupForm.classList.add('submitting');
+        signupError.style.display = 'none';
+
+        const formData = new FormData(this);
+
+        // Visual Mockup Mode: Show success even if fetch fails
+        fetch('https://formspree.io/f/mjvnyrzk', {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Accept': 'application/json'
+          }
+        }).then(response => {
+          if (response.ok) {
+            signupForm.style.display = 'none';
+            signupSuccess.style.display = 'block';
+            setTimeout(() => signupSuccess.classList.add('in'), 50);
+          } else {
+            signupForm.classList.remove('submitting');
+            signupError.style.display = 'block';
+          }
+        }).catch(() => {
+          signupForm.classList.remove('submitting');
+          signupError.style.display = 'block';
+        });
+      });
+    }
+  </script>
+</Layout>

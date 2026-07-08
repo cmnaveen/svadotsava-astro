@@ -1,0 +1,618 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Svādotsava™ — The Cafe" activePage="cafe">
+  <main>
+    <section class="hero">
+      <div class="hero-watermark" aria-hidden="true">
+        <img src="assets/images/brand/black_logo_circle_nobg.png" alt="" />
+      </div>
+
+      <div class="container hero-inner">
+        <h1 class="reveal" data-delay="0">The Cafe Experience.<br />Sip, Savor, Connect.</h1>
+        <p class="tagline reveal" data-delay="100">A Celebration of Taste</p>
+
+        <div class="trinity reveal" data-delay="200">
+          <div class="tri-item">
+            <div class="tri-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M8 6c0 2-2 4-4 4M8 10c0 2-2 4-4 4M8 14c0 2-2 4-4 4M16 6c0 2 2 4 4 4M16 10c0 2 2 4 4 4M16 14c0 2 2 4 4 4"/></svg></div>
+            <div class="tri-label">Golden Grains</div>
+          </div>
+          <div class="tri-item">
+            <div class="tri-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg></div>
+            <div class="tri-label">Heart of Coffee</div>
+          </div>
+          <div class="tri-item">
+            <div class="tri-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10ZM2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+            <div class="tri-label">Spirit of Tea</div>
+          </div>
+        </div>
+
+        <p class="sub reveal" data-delay="300" style="margin-top:20px;">Welcome to Svādotsava<sup class="tm">&trade;</sup>—where ancient wisdom meets the modern palate</p>
+        <div class="goldline reveal" data-delay="400" style="margin-top:20px;">— A CELEBRATION OF TASTE —</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container center">
+        <h2 class="reveal">The Spirit of Svādotsava<sup class="tm">&trade;</sup></h2>
+        <p class="lead reveal" data-delay="120">
+          In the sacred Shastras, <em>Svāda</em> is more than taste—it is the soulful relishing of life’s essence.
+          Combined with <em>Utsava</em>, which the Shiva Purana defines as a “celebration that removes worldly sorrow,”
+          our name is our mission.
+        </p>
+        <p class="lead reveal" data-delay="220" style="margin-top:10px;">
+          We believe that a meal should be a transformative experience—an offering of warmth, purity, and joy
+          that leaves you lighter than when you arrived.
+        </p>
+        <div class="quote reveal" data-delay="320">
+          “At Svādotsava<sup class="tm">&trade;</sup>, we don’t just serve food—we invite you to a celebration that removes the day’s weary
+          through exceptional hospitality.”
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="muted-section">
+      <div class="container">
+        <div class="center">
+          <h2 class="reveal">The Cafe Experience</h2>
+          <p class="lead reveal" data-delay="120">Artisanal Breads, Bespoke Bowls & Handcrafted Serves</p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="tab-bar reveal" data-delay="0" style="margin-top: 30px;">
+          <button class="tab active" data-filter="all" id="tab-all">✦ All Items</button>
+          <button class="tab" data-filter="bakery" id="tab-bakery">✦ Bakes & Pastries</button>
+          <button class="tab" data-filter="savoury" id="tab-savoury">✦ Savoury & Bowls</button>
+          <button class="tab" data-filter="drinks" id="tab-drinks">✦ Drinks</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" style="margin-top: 40px;">
+          <!-- Signature Bakes & Pastries -->
+          <div class="menu-card reveal" data-delay="100" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/butter_croissant.png" alt="Butter Croissant" loading="lazy" />
+              <span class="card-badge badge-food">Bake</span>
+            </div>
+            <div class="card-body">
+              <h3>Butter Croissant</h3>
+              <p>Flaky, golden, classic buttery layers</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Classic</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="150" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/vegan_croissant.png" alt="Vegan Butter Croissant" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Butter Croissant</h3>
+              <p>Plant-based flaky layers, just as buttery and crisp</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="200" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/almond_croissant.png" alt="Almond Croissant" loading="lazy" />
+              <span class="card-badge badge-food">Bake</span>
+            </div>
+            <div class="card-body">
+              <h3>Almond Croissant</h3>
+              <p>Filled with almond cream, topped with sliced almonds</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan Option</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="250" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/pistachio_roll.png" alt="Vegan Pistachio Cream Roll" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Pistachio Cream Roll</h3>
+              <p>Swirled dough with nutty pistachio cream & chocolate chunks</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="300" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/cinnamon_roll.png" alt="Vegan Cinnamon Roll" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Cinnamon Roll</h3>
+              <p>Gooey swirl topped with vegan cream cheese frosting</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Muffins & Sweet Bites -->
+          <div class="menu-card reveal" data-delay="100" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/blueberry_muffin.png" alt="Blueberry Crumble Muffin" loading="lazy" />
+              <span class="card-badge badge-food">Bake</span>
+            </div>
+            <div class="card-body">
+              <h3>Blueberry Crumble Muffin</h3>
+              <p>Bursting with fresh blueberries and crunchy streusel top</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan Option</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="150" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/banana_muffin.png" alt="Vegan Banana Walnut Muffin" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Banana Walnut Muffin</h3>
+              <p>Moist banana base loaded with crunchy walnuts</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="200" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/fudgy_brownie.png" alt="Vegan Fudgy Brownie" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Fudgy Brownie</h3>
+              <p>Rich, dense dark chocolate brownie (walnut option)</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cakes & Desserts -->
+          <div class="menu-card reveal" data-delay="250" data-category="bakery">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/vegan_cheesecake.png" alt="Vegan Cheesecake" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Cheesecake</h3>
+              <p>Creamy cashew-based with seasonal fruit topping (e.g., berries)</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Savoury Quick Bites & Meals -->
+          <div class="menu-card reveal" data-delay="100" data-category="savoury">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/avocado_toast.png" alt="Vegan Avocado Toast" loading="lazy" />
+              <span class="card-badge badge-food">Vegan</span>
+            </div>
+            <div class="card-body">
+              <h3>Vegan Avocado Toast</h3>
+              <p>Smashed avocado on sourdough with chili flakes, tomato & microgreens</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="150" data-category="savoury">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/mushroom_toast.png" alt="Mushroom &amp; Truffle Toast" loading="lazy" />
+              <span class="card-badge badge-food">Savoury</span>
+            </div>
+            <div class="card-body">
+              <h3>Mushroom &amp; Truffle Toast</h3>
+              <p>Wild mushrooms sautéed in garlic herb butter on sourdough, truffle oil &amp; shaved parmesan</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Chef's Pick</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="200" data-category="savoury">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/caprese_toast.png" alt="Caprese Toast" loading="lazy" />
+              <span class="card-badge badge-food">Veg</span>
+            </div>
+            <div class="card-body">
+              <h3>Caprese Toast</h3>
+              <p>Toasted sourdough with fresh mozzarella, ripe tomato, basil &amp; balsamic glaze</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegetarian</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="250" data-category="savoury">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/pesto_veggie_toast.png" alt="Pesto Roasted Veggie Toast" loading="lazy" />
+              <span class="card-badge badge-food">Veg</span>
+            </div>
+            <div class="card-body">
+              <h3>Pesto Roasted Veggie Toast</h3>
+              <p>Sourdough with basil pesto, roasted zucchini, bell peppers, cherry tomatoes &amp; pine nuts</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drinks Section -->
+          <div class="menu-card reveal" data-delay="100" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/turmeric_latte.png" alt="Golden Turmeric Latte" loading="lazy" />
+              <span class="card-badge badge-drink">Drink</span>
+            </div>
+            <div class="card-body">
+              <h3>Golden Turmeric Latte</h3>
+              <p>Warm steamed milk blended with turmeric, ginger, cinnamon &amp; a touch of honey</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag" style="border: 1px solid var(--accent); color: var(--primary-dark); background: transparent;">✦ Vegan Option</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal" data-delay="150" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/mango_lassi.png" alt="Mango Lassi" loading="lazy" />
+              <span class="card-badge badge-drink">Drink</span>
+            </div>
+            <div class="card-body">
+              <h3>Mango Lassi</h3>
+              <p>Thick chilled mango &amp; yogurt blend, topped with a fresh mango slice &amp; cardamom</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Refreshing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Divider: Filter Coffee -->
+          <div style="display:flex;align-items:center;gap:16px;margin:48px 0 24px;grid-column:1/-1;" class="reveal drinks-divider">
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+            <span style="font-family:'Playfair Display',serif;font-size:1rem;color:var(--accent,#c09050);white-space:nowrap;">✦ Filter Coffee</span>
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+          </div>
+
+          <!-- Svādotsava Filter Coffee -->
+          <div class="menu-card reveal" data-delay="100" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/svadotsava_filter_coffee.png" alt="Svādotsava Filter Coffee" loading="lazy" />
+              <span class="card-badge badge-drink">Filter</span>
+            </div>
+            <div class="card-body">
+              <h3>Svādotsava Filter Coffee</h3>
+              <p>Our signature house-blend decoction, slow-dripped to perfection, served in a traditional stainless steel tumbler — 160 to 170 ml in a 180 ml tumbler.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Signature</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Royal Strong Coffee -->
+          <div class="menu-card reveal" data-delay="120" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/royal_strong_coffee.png" alt="Royal Strong Coffee" loading="lazy" />
+              <span class="card-badge badge-drink">Filter</span>
+            </div>
+            <div class="card-body">
+              <h3>Royal Strong Coffee</h3>
+              <p>A bold, full-bodied decoction for those who love their coffee dark and intense — 150 to 160 ml in a 180 ml tumbler.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Bold</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Classic Filter Coffee -->
+          <div class="menu-card reveal" data-delay="140" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/classic_filter_coffee.png" alt="Classic Filter Coffee" loading="lazy" />
+              <span class="card-badge badge-drink">Filter</span>
+            </div>
+            <div class="card-body">
+              <h3>Classic Filter Coffee</h3>
+              <p>A timeless South Indian filter coffee with perfectly balanced decoction and milk — 160 to 170 ml in a 180 ml tumbler.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Classic</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Divider: Specialty Espresso -->
+          <div style="display:flex;align-items:center;gap:16px;margin:48px 0 24px;grid-column:1/-1;" class="reveal drinks-divider">
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+            <span style="font-family:'Playfair Display',serif;font-size:1rem;color:var(--accent,#c09050);white-space:nowrap;">✦ Specialty Espresso</span>
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+          </div>
+
+          <!-- Espresso -->
+          <div class="menu-card reveal" data-delay="100" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/espresso.png" alt="Espresso" loading="lazy" />
+              <span class="card-badge badge-drink">Coffee</span>
+            </div>
+            <div class="card-body">
+              <h3>Espresso</h3>
+              <p>A concentrated 30 ml shot pulled at 93.5°C in a 60 ml cup — thick crema, tiger-striped and served immediately.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Signature</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Americano -->
+          <div class="menu-card reveal" data-delay="120" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/americano.png" alt="Americano" loading="lazy" />
+              <span class="card-badge badge-drink">Coffee</span>
+            </div>
+            <div class="card-body">
+              <h3>Americano</h3>
+              <p>Double espresso topped with hot filtered water in a 200 ml cup — 160 to 180 ml of smooth, full-flavoured black coffee.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Classic</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cappuccino -->
+          <div class="menu-card reveal" data-delay="140" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/cappuccino.png" alt="Cappuccino" loading="lazy" />
+              <span class="card-badge badge-drink">Coffee</span>
+            </div>
+            <div class="card-body">
+              <h3>Cappuccino</h3>
+              <p>Espresso with perfectly steamed milk and thick velvety foam in a 200 ml cup — 160 to 180 ml, finished with a dusting of cocoa.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Classic</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latte -->
+          <div class="menu-card reveal" data-delay="160" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/latte.png" alt="Latte" loading="lazy" />
+              <span class="card-badge badge-drink">Coffee</span>
+            </div>
+            <div class="card-body">
+              <h3>Latte</h3>
+              <p>Espresso with steamed microfoam milk in a 250 ml cup — 200 to 220 ml, with delicate latte art on top.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Smooth</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Divider: Cold Coffee -->
+          <div style="display:flex;align-items:center;gap:16px;margin:48px 0 24px;grid-column:1/-1;" class="reveal drinks-divider">
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+            <span style="font-family:'Playfair Display',serif;font-size:1rem;color:var(--accent,#c09050);white-space:nowrap;">✦ Cold Coffee</span>
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+          </div>
+
+          <!-- Classic Cold Coffee -->
+          <div class="menu-card reveal" data-delay="100" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/classic_cold_coffee.png" alt="Classic Cold Coffee" loading="lazy" />
+              <span class="card-badge badge-drink">Iced</span>
+            </div>
+            <div class="card-body">
+              <h3>Classic Cold Coffee</h3>
+              <p>Creamy blended iced coffee topped with whipped cream — 250 to 280 ml served in a chilled 300 ml glass.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Refreshing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chocolate Cold Coffee -->
+          <div class="menu-card reveal" data-delay="120" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/chocolate_cold_coffee.png" alt="Chocolate Cold Coffee" loading="lazy" />
+              <span class="card-badge badge-drink">Iced</span>
+            </div>
+            <div class="card-body">
+              <h3>Chocolate Cold Coffee</h3>
+              <p>Rich blended coffee with dark chocolate, whipped cream and chocolate drizzle — 250 to 280 ml in a 300 ml glass.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Indulgent</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Caramel Cold Coffee -->
+          <div class="menu-card reveal" data-delay="140" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/caramel_cold_coffee.png" alt="Caramel Cold Coffee" loading="lazy" />
+              <span class="card-badge badge-drink">Iced</span>
+            </div>
+            <div class="card-body">
+              <h3>Caramel Cold Coffee</h3>
+              <p>Smooth iced coffee swirled with golden caramel, topped with whipped cream and caramel drizzle — 250 to 280 ml in a 300 ml glass.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Sweet</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Iced Latte -->
+          <div class="menu-card reveal" data-delay="160" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/iced_latte.png" alt="Iced Latte" loading="lazy" />
+              <span class="card-badge badge-drink">Iced</span>
+            </div>
+            <div class="card-body">
+              <h3>Iced Latte</h3>
+              <p>Double espresso layered over cold milk and ice — 250 to 270 ml served in a 300 ml glass. Stir before drinking.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Smooth</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Divider: Tea -->
+          <div style="display:flex;align-items:center;gap:16px;margin:48px 0 24px;grid-column:1/-1;" class="reveal drinks-divider">
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+            <span style="font-family:'Playfair Display',serif;font-size:1rem;color:var(--accent,#c09050);white-space:nowrap;">✦ Tea</span>
+            <div style="flex:1;height:1px;background:var(--accent,#c09050);opacity:0.4;"></div>
+          </div>
+
+          <!-- Masala Tea -->
+          <div class="menu-card reveal" data-delay="100" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/masala_tea.png" alt="Masala Tea" loading="lazy" />
+              <span class="card-badge badge-drink">Tea</span>
+            </div>
+            <div class="card-body">
+              <h3>Masala Tea</h3>
+              <p>Aromatic blend of black tea with cardamom, ginger, cinnamon and clove — 120 to 130 ml served in a 150 ml cup.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Spiced</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ginger Tea -->
+          <div class="menu-card reveal" data-delay="120" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/ginger_tea.png" alt="Ginger Tea" loading="lazy" />
+              <span class="card-badge badge-drink">Tea</span>
+            </div>
+            <div class="card-body">
+              <h3>Ginger Tea</h3>
+              <p>Fresh ginger steeped in hot water with a hint of honey and lemon — 120 to 130 ml served in a 150 ml cup.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Soothing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cardamom Tea -->
+          <div class="menu-card reveal" data-delay="140" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/cardamom_tea.png" alt="Cardamom Tea" loading="lazy" />
+              <span class="card-badge badge-drink">Tea</span>
+            </div>
+            <div class="card-body">
+              <h3>Cardamom Tea</h3>
+              <p>Fragrant black tea infused with crushed green cardamom pods — 120 to 130 ml served in a 150 ml cup.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Aromatic</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Black Tea -->
+          <div class="menu-card reveal" data-delay="160" data-category="drinks">
+            <div class="card-img-wrap">
+              <img src="assets/images/menu/black_tea.png" alt="Black Tea" loading="lazy" />
+              <span class="card-badge badge-drink">Tea</span>
+            </div>
+            <div class="card-body">
+              <h3>Black Tea</h3>
+              <p>Pure, unflavoured black tea brewed to a clean amber-brown — 120 to 130 ml served in a 150 ml cup.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span class="card-tag">Classic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTE SECTION -->
+    <section class="muted-section">
+      <div class="container center">
+        <h2 class="reveal">A Note on Our Menu</h2>
+        <p class="lead reveal" data-delay="100">
+          Our menu is a heartfelt celebration of South India's rich culinary heritage. Every item is prepared fresh
+          with quality ingredients, time-tested recipes, and the warmth of a home kitchen. Prices and full menu
+          details will be announced closer to opening.
+        </p>
+        <p class="lead reveal" data-delay="200" style="margin-top:12px;">
+          Have a question or a special request? <a href="mailto:svadotsava.cafe@gmail.com" style="color:var(--primary);font-weight:600;">Reach out to us</a> — we'd love to hear from you.
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta">
+      <div class="container">
+        <h2 class="reveal">Your First Sip Awaits.</h2>
+        <p class="reveal" data-delay="120">Reserve your place on the exclusive opening list — be there on Day One.</p>
+        <div class="btn-row reveal" data-delay="220">
+          <a class="btn primary white" href="index.html#signup-container">Notify Me When We Open <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script is:inline>
+    // Scroll reveal animations
+    const revealEls = [...document.querySelectorAll('.reveal')];
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const delay = parseInt(el.getAttribute('data-delay') || '0', 10);
+        setTimeout(() => el.classList.add('in'), delay);
+        io.unobserve(el);
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => io.observe(el));
+    window.addEventListener('load', () => {
+      revealEls.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.95) {
+          const delay = parseInt(el.getAttribute('data-delay') || '0', 10);
+          setTimeout(() => el.classList.add('in'), delay);
+        }
+      });
+    });
+
+    // Category filter tabs
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('.tab-bar .tab');
+      const cards = document.querySelectorAll('.menu-grid .menu-card');
+      const drinksDividers = document.querySelectorAll('.menu-grid .drinks-divider');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          const filter = tab.getAttribute('data-filter');
+
+          cards.forEach(card => {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.style.display = '';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+
+          const showDividers = filter === 'all' || filter === 'drinks';
+          drinksDividers.forEach(d => { d.style.display = showDividers ? '' : 'none'; });
+        });
+      });
+    });
+  </script>
+</Layout>
